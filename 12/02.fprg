@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="02"/>
+        <attribute name="authors" value="&#1079;&#1072;&#1088;&#1080;&#1085;&#1072;"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 04:22:16 TK"/>
+        <attribute name="created" value="0LfQsNGA0LjQvdCwO0RFU0tUT1AtOENNSkU4SzsyMDI2LTEyLTAzOzA0OjE0OjAzIFRLOzg4MDc="/>
+        <attribute name="edited" value="0LfQsNGA0LjQvdCwO0RFU0tUT1AtOENNSkU4SzsyMDI2LTEyLTAzOzA0OjIyOjE2IFRLOzE7ODkxOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <output expression="a + b" newline="True"/>
+            <output expression="a - b" newline="True"/>
+            <output expression="a * b" newline="True"/>
+            <output expression="a / b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
